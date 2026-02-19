@@ -41,5 +41,7 @@ Troubleshot enrollment using system logs
 - Enrollment Troubleshooting</b>
 
 <h2>Lab walk-through:</h2>
-
+Will be uploading soon.
 <p align="center">
+
+
