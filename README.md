@@ -41,7 +41,19 @@ Troubleshot enrollment using system logs
 - Enrollment Troubleshooting</b>
 
 <h2>Lab walk-through:</h2>
-Will be uploading soon.
-<p align="center">
+<b>Will be uploading soon.</b>
+
+</p>
+
+<!--
+ ```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
+```
+--!>
+
 
 
